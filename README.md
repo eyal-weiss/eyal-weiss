@@ -2,25 +2,27 @@
 
 <img src="profile.jpg" align="right" width="220">
 
-Postdoctoral Scholar in **AI & Robotics** at the [Computational Robotics Lab (CRL)](https://crl.cs.technion.ac.il/), Computer Science Faculty, [Technion](https://www.cs.technion.ac.il/) — Israel Institute of Technology.
+Postdoctoral Researcher in **AI & Robotics** at the [Robotics Institute](https://www.ri.cmu.edu/), Carnegie Mellon University, affiliated with the [Search-based Planning Laboratory (SBPL)](https://www.ri.cmu.edu/robotics-groups/search-based-planning-laboratory/) and the [ARCS Lab](https://arcs-group.github.io/). Previously a postdoc at the [Computational Robotics Lab (CRL)](https://crl.cs.technion.ac.il/), Technion.
 
-My research focuses on **Planning, Search & Optimization**, with broad applications in AI & robotics. I develop theory, algorithms and planners/solvers.
+My research focuses on **Planning, Search & Optimization**, with broad applications in AI & robotics. I develop theory, algorithms and planners/solvers. I am particularly interested in planning with learned skills and models: composing learned robot skills into reliable, long-horizon behavior.
 
-### Currently Working On
-- Motion planning and manipulation for dual-armed robots
-- Motion planning for snake-like robots
-- Multi-agent warehouse optimization
-- Planning with dynamically estimated action models
-- Bidirectional heuristic search
+### Research Interests
+- Heuristic and bidirectional search
+- AI planning, including planning with dynamically estimated action models
+- Motion planning for robotics
+- Multi-agent planning and combinatorial optimization
 
 ### Recent Highlights
+- [Generalizing Multi-Objective Search via Objective-Aggregation Functions](https://arxiv.org/abs/2509.22085) — accepted to **IEEE RA-L**
+- Launched [Wonderlattice](https://wonderlattice.com), a free collection of hands-on experiments with big mathematical ideas
 - **Best Paper Award** at SoCS 2025 for [From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
+- [Bidirectional Search while Ensuring Meet-In-The-Middle via Effective and Efficient-to-Compute Termination Conditions](https://doi.org/10.24963/ijcai.2025/999) — **IJCAI 2025**
 - [PDBs Go Numeric: Pattern-Database Heuristics for Simple Numeric Planning](https://ojs.aaai.org/index.php/AAAI/article/view/34851) — **AAAI 2025**
-- [Bidirectional Search while Ensuring Meet-In-The-Middle via Effective and Efficient-to-Compute Termination Conditions](https://ijcai-preprints.s3.us-west-1.amazonaws.com/2025/1923.pdf) — **IJCAI 2025**
 - [BLITstar](https://github.com/yi213-robotic/BLITstar-ICRA2025) motion planner integrated into the [Open Motion Planning Library (OMPL)](https://ompl.kavrakilab.org/)
 - Workshop organizer: RIPL @ ICAPS 2026, HSDIP @ ICAPS 2025, RDDPS @ ICAPS 2023–2024
 
 ### Featured Repositories
+- [**wonderlattice**](https://github.com/eyal-weiss/wonderlattice) — Hands-on interactive math experiments for curious minds of any age ([wonderlattice.com](https://wonderlattice.com))
 - [**wh-rearrangement**](https://github.com/CRL-Technion/wh-rearrangement) — Makespan-optimal multi-agent warehouse rearrangement (SoCS 2025 Best Paper)
 - [**plandem-public**](https://github.com/eyal-weiss/plandem-public) — Domain-independent planner with dynamically estimated action models
 - [**BLITstar**](https://github.com/yi213-robotic/BLITstar-ICRA2025) — Bidirectional lazy incremental motion planner (integrated into OMPL)
