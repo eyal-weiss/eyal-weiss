@@ -13,7 +13,7 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - Multi-agent planning and combinatorial optimization
 
 ### Recent Highlights
-- [Generalizing Multi-Objective Search via Objective-Aggregation Functions](https://arxiv.org/abs/2509.22085) — accepted to **IEEE RA-L**
+- [Generalizing Multi-Objective Search via Objective-Aggregation Functions](https://doi.org/10.1109/LRA.2026.3741789) — **IEEE RA-L 2026**
 - Launched [Wonderlattice](https://wonderlattice.com), a free collection of hands-on experiments with big mathematical ideas
 - **Best Paper Award** at SoCS 2025 for [From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
 - [Bidirectional Search while Ensuring Meet-In-The-Middle via Effective and Efficient-to-Compute Termination Conditions](https://doi.org/10.24963/ijcai.2025/999) — **IJCAI 2025**
