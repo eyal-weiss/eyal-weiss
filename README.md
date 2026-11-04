@@ -28,7 +28,26 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - [**BLITstar**](https://github.com/yi213-robotic/BLITstar-ICRA2025) — Bidirectional lazy incremental motion planner (integrated into OMPL)
 - [**MEET**](https://github.com/yi213-robotic/MEET) — Bidirectional search with meet-in-the-middle guarantees
 
-Outside of research, I am an active investor. I occasionally share opinions on my [X profile](https://x.com/eyal__weiss) and publish investment theses and financial models as GitHub repositories.
+Outside of research, I am an active investor. I occasionally share opinions on my [X profile](https://x.com/eyal__weiss) and publish company analyses and valuation models on GitHub as educational resources (listed below).
+
+<details>
+<summary><b>Company analyses</b> (educational resources)</summary>
+
+Case studies in company research and valuation modelling. Each repository holds a written analysis, a company background document and a Jupyter model. They are educational material, not investment advice or recommendations.
+
+| Company | Last updated |
+|---|---|
+| [BranchOut Food (NASDAQ: BOF)](https://github.com/eyal-weiss/BOF-investment-analysis) | Jul 22, 2026 |
+| [dLocal (NASDAQ: DLO)](https://github.com/eyal-weiss/DLO-investment-analysis) | Jul 21, 2026 |
+| [Eco (Atlantic) Oil & Gas (AIM: ECO)](https://github.com/eyal-weiss/ECO-investment-analysis) | Jul 23, 2026 |
+| [Grab Holdings (NASDAQ: GRAB)](https://github.com/eyal-weiss/GRAB-investment-analysis) | Nov 4, 2026 |
+| [High Tide (NASDAQ: HITI)](https://github.com/eyal-weiss/HITI-investment-analysis) | Jul 21, 2026 |
+| [Pagaya Technologies (NASDAQ: PGY)](https://github.com/eyal-weiss/PGY-investment-analysis) | Jul 21, 2026 |
+| [Palantir Technologies (NASDAQ: PLTR)](https://github.com/eyal-weiss/PLTR-investment-analysis) | Jul 21, 2026 |
+| [The Real Brokerage (NASDAQ: REAX)](https://github.com/eyal-weiss/REAX-investment-analysis) | Jul 21, 2026 |
+| [Shelly Group (BSE: SLYG)](https://github.com/eyal-weiss/SLYG-investment-analysis) | Jul 21, 2026 |
+
+</details>
 
 ### Links
 
