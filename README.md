@@ -13,6 +13,7 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - Multi-agent planning and combinatorial optimization
 
 ### Recent Highlights
+- [Small Is Not Dead: Distance-Aware Cluster Revival for e-means](https://arxiv.org/abs/2611.18238) — **arXiv preprint 2026** · [code](https://github.com/eyal-weiss/emeans-distance-revival)
 - [Generalizing Multi-Objective Search via Objective-Aggregation Functions](https://doi.org/10.1109/LRA.2026.3741789) — **IEEE RA-L 2026**
 - Launched [Wonderlattice](https://wonderlattice.com), a free collection of hands-on experiments with big mathematical ideas
 - **Best Paper Award** at SoCS 2025 for [From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
@@ -22,6 +23,7 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - Workshop organizer: RIPL @ ICAPS 2026, HSDIP @ ICAPS 2025, RDDPS @ ICAPS 2023–2024
 
 ### Featured Repositories
+- [**emeans-distance-revival**](https://github.com/eyal-weiss/emeans-distance-revival) — Distance-aware cluster revival for e-means, a mini-batch k-means algorithm in FAISS (arXiv 2026)
 - [**wonderlattice**](https://github.com/eyal-weiss/wonderlattice) — Hands-on interactive math experiments for curious minds of any age ([wonderlattice.com](https://wonderlattice.com))
 - [**wh-rearrangement**](https://github.com/CRL-Technion/wh-rearrangement) — Makespan-optimal multi-agent warehouse rearrangement (SoCS 2025 Best Paper)
 - [**plandem-public**](https://github.com/eyal-weiss/plandem-public) — Domain-independent planner with dynamically estimated action models
