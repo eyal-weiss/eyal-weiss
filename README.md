@@ -13,6 +13,7 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - Multi-agent planning and combinatorial optimization
 
 ### Recent Highlights
+- *From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem* — accepted to **Artificial Intelligence (AIJ)**, extended version of our [SoCS 2025 Best Paper](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
 - [Small Is Not Dead: Distance-Aware Cluster Revival for e-means](https://arxiv.org/abs/2611.18238) — **arXiv preprint 2026** · [code](https://github.com/eyal-weiss/emeans-distance-revival)
 - [Generalizing Multi-Objective Search via Objective-Aggregation Functions](https://doi.org/10.1109/LRA.2026.3741789) — **IEEE RA-L 2026**
 - Launched [Wonderlattice](https://wonderlattice.com), a free collection of hands-on experiments with big mathematical ideas
