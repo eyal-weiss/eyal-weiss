@@ -4,7 +4,7 @@
 
 Postdoctoral Researcher in **AI & Robotics** at the [Robotics Institute](https://www.ri.cmu.edu/), Carnegie Mellon University, affiliated with the [Search-based Planning Laboratory (SBPL)](https://www.ri.cmu.edu/robotics-groups/search-based-planning-laboratory/) and the [ARCS Lab](https://arcs-group.github.io/). Previously a postdoc at the [Computational Robotics Lab (CRL)](https://crl.cs.technion.ac.il/), Technion.
 
-My research focuses on **Planning, Search & Optimization**, with broad applications in AI & robotics. I develop theory, algorithms and planners/solvers. I am particularly interested in planning with learned skills and models: composing learned robot skills into reliable, long-horizon behavior.
+My research focuses on **Planning, Search & Optimization**, with broad applications in AI & robotics. I develop theory, algorithms and planners/solvers. I am particularly interested in planning with learned skills and models: composing learned robot skills into reliable, long-horizon behavior. I am also broadly interested in AI algorithms.
 
 ### Research Interests
 - Heuristic and bidirectional search
@@ -14,29 +14,32 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 
 ### Recent Highlights
 - *From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem* — accepted to **Artificial Intelligence (AIJ)**, extended version of our [SoCS 2025 Best Paper](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
-- [Small Is Not Dead: Distance-Aware Cluster Revival for e-means](https://arxiv.org/abs/2611.18238) — **arXiv preprint 2026** · [code](https://github.com/eyal-weiss/emeans-distance-revival)
+- Three clustering preprints on **arXiv 2026**, all following e-means, a mini-batch k-means algorithm in FAISS:
+  - [Small Is Not Dead: Distance-Aware Cluster Revival for e-means](https://arxiv.org/abs/2611.18238) · [code](https://github.com/eyal-weiss/emeans-distance-revival)
+  - [Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means](https://arxiv.org/abs/2611.36708) · [code](https://github.com/eyal-weiss/emeans-net-gain-revival)
+  - [miniREM: a few-pass EM algorithm for Gaussian mixtures](https://arxiv.org/abs/2612.11252) · [code](https://github.com/eyal-weiss/minirem)
+- [A Principled Methodology for Motion Planning of Novel Robots: A Case Study on the Multi-Stable Robot](https://arxiv.org/abs/2612.03681) — **arXiv preprint 2026** · [code](https://github.com/eyal-weiss/MSR_public)
 - [Generalizing Multi-Objective Search via Objective-Aggregation Functions](https://doi.org/10.1109/LRA.2026.3741789) — **IEEE RA-L 2026**
 - Launched [Wonderlattice](https://wonderlattice.com), a free collection of hands-on experiments with big mathematical ideas
 - **Best Paper Award** at SoCS 2025 for [From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
 - [Bidirectional Search while Ensuring Meet-In-The-Middle via Effective and Efficient-to-Compute Termination Conditions](https://doi.org/10.24963/ijcai.2025/999) — **IJCAI 2025**
 - [PDBs Go Numeric: Pattern-Database Heuristics for Simple Numeric Planning](https://ojs.aaai.org/index.php/AAAI/article/view/34851) — **AAAI 2025**
-- [BLITstar](https://github.com/yi213-robotic/BLITstar-ICRA2025) motion planner integrated into the [Open Motion Planning Library (OMPL)](https://ompl.kavrakilab.org/)
 - Workshop organizer: RIPL @ ICAPS 2026, HSDIP @ ICAPS 2025, RDDPS @ ICAPS 2023–2024
 
 ### Featured Repositories
+- [**minirem**](https://github.com/eyal-weiss/minirem) — miniREM, a few-pass EM algorithm for Gaussian mixture models (arXiv 2026)
+- [**emeans-net-gain-revival**](https://github.com/eyal-weiss/emeans-net-gain-revival) — Net-gain revival for e-means: a cluster's center moves only when the split it funds is likely to pay off (arXiv 2026)
 - [**emeans-distance-revival**](https://github.com/eyal-weiss/emeans-distance-revival) — Distance-aware cluster revival for e-means, a mini-batch k-means algorithm in FAISS (arXiv 2026)
 - [**wonderlattice**](https://github.com/eyal-weiss/wonderlattice) — Hands-on interactive math experiments for curious minds of any age ([wonderlattice.com](https://wonderlattice.com))
 - [**wh-rearrangement**](https://github.com/CRL-Technion/wh-rearrangement) — Makespan-optimal multi-agent warehouse rearrangement (SoCS 2025 Best Paper)
 - [**plandem-public**](https://github.com/eyal-weiss/plandem-public) — Domain-independent planner with dynamically estimated action models
-- [**BLITstar**](https://github.com/yi213-robotic/BLITstar-ICRA2025) — Bidirectional lazy incremental motion planner (integrated into OMPL)
-- [**MEET**](https://github.com/yi213-robotic/MEET) — Bidirectional search with meet-in-the-middle guarantees
 
 Outside of research, I am an active investor. I occasionally share opinions on my [X profile](https://x.com/eyal__weiss) and publish company analyses and valuation models on GitHub as educational resources (listed below).
 
 <details>
 <summary><b>Company analyses</b> (educational resources)</summary>
 
-Case studies in company research and valuation modelling. Each repository holds a written analysis, a company background document and a Jupyter model. They are educational material, not investment advice or recommendations.
+Case studies in company research and valuation modeling. Each repository holds a written analysis, a company background document and a Jupyter model. They are educational material, not investment advice or recommendations.
 
 | Company | Last updated |
 |---|---|
