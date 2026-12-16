@@ -13,6 +13,7 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - Multi-agent planning and combinatorial optimization
 
 ### Recent Highlights
+- *Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models* — accepted to the **WoMAPF workshop at AAAI 2027** · [code](https://github.com/eyal-weiss/refit)
 - *From Agent Centric to Obstacle Centric Planning: A Makespan-Optimal Algorithm for the Multi-Agent Warehouse Rearrangement Problem* — accepted to **Artificial Intelligence (AIJ)**, extended version of our [SoCS 2025 Best Paper](https://ojs.aaai.org/index.php/SOCS/article/view/35985/38140)
 - Three clustering preprints on **arXiv 2026**, all following e-means, a mini-batch k-means algorithm in FAISS:
   - [Small Is Not Dead: Distance-Aware Cluster Revival for e-means](https://arxiv.org/abs/2611.18238) · [code](https://github.com/eyal-weiss/emeans-distance-revival)
@@ -27,6 +28,7 @@ My research focuses on **Planning, Search & Optimization**, with broad applicati
 - Workshop organizer: RIPL @ ICAPS 2026, HSDIP @ ICAPS 2025, RDDPS @ ICAPS 2023–2024
 
 ### Featured Repositories
+- [**refit**](https://github.com/eyal-weiss/refit) — Refit: an LLM adapts multi-agent path finding (MAPF) algorithms to large agents of different sizes (WoMAPF @ AAAI 2027)
 - [**minirem**](https://github.com/eyal-weiss/minirem) — miniREM, a few-pass EM algorithm for Gaussian mixture models (arXiv 2026)
 - [**emeans-net-gain-revival**](https://github.com/eyal-weiss/emeans-net-gain-revival) — Net-gain revival for e-means: a cluster's center moves only when the split it funds is likely to pay off (arXiv 2026)
 - [**emeans-distance-revival**](https://github.com/eyal-weiss/emeans-distance-revival) — Distance-aware cluster revival for e-means, a mini-batch k-means algorithm in FAISS (arXiv 2026)
